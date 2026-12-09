@@ -113,6 +113,7 @@ fpdstudio/app.py         הממשק הגרפי (Qt6 / PySide6)
 fpdstudio/style.qss      עיצוב כהה
 fpdstudio/data/models.json  רשימת הדגמים (נוצר מהטבלה של הפרויקט)
 scripts/gen_models.py    בנייה מחדש של models.json מה-README
+scripts/browserless_check.py  בדיקת Playwright מול דפדפן מרוחק (Browserless)
 tests/test_core.py       בדיקות לוגיקה
 packaging/               קובץ .desktop ו-PKGBUILD
 ```
@@ -122,6 +123,33 @@ packaging/               קובץ .desktop ו-PKGBUILD
 ```sh
 python3 -m unittest discover -s tests
 ```
+
+## בדיקת דפדפן מרוחק (Browserless)
+
+הסקריפט `scripts/browserless_check.py` מריץ דפדפן ב-Browserless, שירות דפדפן
+מנוהל. הדפדפן אינו רץ על המחשב שלך. Playwright רק מתחבר אליו.
+
+1. פתח חשבון ב-[browserless.io](https://browserless.io) והעתק את הטוקן
+   מעמוד החשבון.
+2. העתק את קובץ הדוגמה ושים בו את הטוקן:
+
+```sh
+cd fpdoom-studio
+cp .env.example .env      # .env אינו נשמר בריפו
+$EDITOR .env              # BROWSERLESS_TOKEN=<הטוקן שלך>
+```
+
+3. התקן את Playwright והרץ:
+
+```sh
+pip install playwright    # או: sudo pacman -S python-playwright
+python3 scripts/browserless_check.py                 # פותח https://example.com
+python3 scripts/browserless_check.py https://browserless.io
+```
+
+הפלט הוא שורת `HTTP 200 - <כותרת העמוד>`. אם `BROWSERLESS_TOKEN` ריק, הסקריפט
+עוצר עם הסבר. אפשר גם להגדיר את הטוקן במשתנה סביבה בלי קובץ: `BROWSERLESS_TOKEN=... python3 scripts/browserless_check.py`.
+בשביל אזור אחר של השירות אפשר להגדיר גם `BROWSERLESS_ENDPOINT`.
 
 ## הערות
 

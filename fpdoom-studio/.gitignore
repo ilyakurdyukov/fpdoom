@@ -7,3 +7,6 @@ __pycache__/
 dist/*
 dist/*/
 !dist/fpdoom-studio-1.0-x86_64.tar.gz
+
+# סודות מקומיים. לא נשמרים בריפו.
+.env

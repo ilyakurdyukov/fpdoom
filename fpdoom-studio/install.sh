@@ -33,6 +33,19 @@ fi
 python3 -c 'import PySide6' >/dev/null 2>&1 || \
     die "PySide6 עדיין חסרה. הרץ: sudo pacman -S pyside6"
 
+# usbutils מספק את פקודת lsusb (אופציונלי; התוכנה קוראת גם ישירות מ-/sys).
+if command -v pacman >/dev/null 2>&1; then
+    sudo pacman -S --needed --noconfirm usbutils >/dev/null 2>&1 || true
+fi
+
+# הרשאה למשתמש רגיל לפתוח מכשירי Spreadtrum על USB (בלי sudo בכל הרצה).
+if command -v sudo >/dev/null 2>&1; then
+    printf 'SUBSYSTEM=="usb", ATTR{idVendor}=="1782", MODE="0666"\n' | \
+        sudo tee /etc/udev/rules.d/51-fpdoom-studio.rules >/dev/null 2>&1 || true
+    sudo udevadm control --reload-rules >/dev/null 2>&1 || true
+    sudo udevadm trigger >/dev/null 2>&1 || true
+fi
+
 say "מעתיק את התוכנה אל $APP"
 rm -rf "$APP"
 install -d "$APP" "$PREFIX/bin" "$PREFIX/share/applications" \

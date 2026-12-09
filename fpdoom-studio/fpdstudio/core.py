@@ -439,12 +439,51 @@ def wad_download_command(workdir):
 
 
 def phone_devices():
-    """Return connected USB lines of Spreadtrum phones (vendor 1782)."""
+    """Return connected USB lines of Spreadtrum phones (vendor 1782).
+
+    We do not rely on the lsusb program: it is often missing on Arch and the
+    GUI would then never show the phone.  The kernel exposes the same data in
+    /sys/bus/usb/devices, so we read it directly and fall back to lsusb when
+    it exists.
+    """
+    found = []
+    sysfs = pathlib.Path("/sys/bus/usb/devices")
+    if sysfs.is_dir():
+        for dev in sysfs.iterdir():
+            try:
+                vendor = (dev / "idVendor").read_text().strip().lower()
+            except OSError:
+                continue
+            if vendor != "1782":
+                continue
+            product = ""
+            try:
+                product = (dev / "idProduct").read_text().strip()
+            except OSError:
+                pass
+            bus = ""
+            try:
+                bus = (dev / "busnum").read_text().strip()
+            except OSError:
+                pass
+            devnum = ""
+            try:
+                devnum = (dev / "devnum").read_text().strip()
+            except OSError:
+                pass
+            label = "1782:%s" % product
+            if bus and devnum:
+                label = "Bus %s Device %s ID %s" % (bus, devnum, label)
+            found.append(label)
+    # lsusb is optional; merge its output without duplicates.
     try:
         out = subprocess.run(["lsusb"], capture_output=True, text=True, timeout=4).stdout
+        for line in out.splitlines():
+            if "1782:" in line.lower() and line.strip() not in found:
+                found.append(line.strip())
     except (OSError, subprocess.SubprocessError):
-        return []
-    return [line.strip() for line in out.splitlines() if "1782:" in line.lower()]
+        pass
+    return found
 
 
 def diagnostics(p):
