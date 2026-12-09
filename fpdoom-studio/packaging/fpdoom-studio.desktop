@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=FPDoom Studio
+Name[he]=סטודיו FPDoom
+GenericName=Feature phone game launcher
+GenericName[he]=משגר משחקים לפלאפון
+Comment=Run FPdoom, Wolfenstein 3D, SNES and more on simple phones
+Comment[he]=הרצת דום, וולפנשטיין, SNES ועוד על פלאפונים פשוטים
+Exec=fpdoom-studio
+Icon=fpdoom-studio
+Terminal=false
+Categories=Game;Utility;
+Keywords=doom;fpdoom;phone;sc6531;ums9117;emulator;
+StartupWMClass=fpdoom-studio

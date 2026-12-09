@@ -1,0 +1,30 @@
+# Maintainer: FPDoom Studio
+pkgname=fpdoom-studio
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="ממשק גרפי בעברית להרצת FPdoom ומשחקים נוספים על פלאפונים פשוטים"
+arch=('any')
+url="https://github.com/melech770/fpdoom"
+license=('MIT')
+depends=('python' 'pyside6')
+options=('!strip')
+source=()
+
+package() {
+    install -d "$pkgdir/usr/lib/fpdoom-studio" \
+               "$pkgdir/usr/bin" \
+               "$pkgdir/usr/share/applications" \
+               "$pkgdir/usr/share/icons/hicolor/256x256/apps"
+    cp -r "$startdir/fpdstudio" "$pkgdir/usr/lib/fpdoom-studio/"
+    install -m644 "$startdir/packaging/fpdoom-studio.desktop" \
+        "$pkgdir/usr/share/applications/fpdoom-studio.desktop"
+    if [ -f "$startdir/packaging/fpdoom-studio.png" ]; then
+        install -m644 "$startdir/packaging/fpdoom-studio.png" \
+            "$pkgdir/usr/share/icons/hicolor/256x256/apps/fpdoom-studio.png"
+    fi
+    cat > "$pkgdir/usr/bin/fpdoom-studio" <<'EOF'
+#!/bin/sh
+PYTHONPATH="/usr/lib/fpdoom-studio${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m fpdstudio "$@"
+EOF
+    chmod 755 "$pkgdir/usr/bin/fpdoom-studio"
+}
