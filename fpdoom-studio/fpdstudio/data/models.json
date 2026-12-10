@@ -1,0 +1,1203 @@
+[
+ {
+  "num": 1,
+  "name": "F+ F256",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9306",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 2,
+  "name": "Digma Linx B241",
+  "chip": "SC6531E",
+  "lcd": "240x320 ST7789",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 3,
+  "name": "F+ Ezzy 4",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "1",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 4,
+  "name": "Joy's S21",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9108",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 5,
+  "name": "Vertex M115",
+  "chip": "SC6531",
+  "lcd": "128x128 ST7735S",
+  "boot_key": "up",
+  "extra": [
+   "--lcd 0x807c89f0"
+  ],
+  "note": "מזהה מסך מיוחד",
+  "spd_pre": []
+ },
+ {
+  "num": 6,
+  "name": "Vertex С323",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 7,
+  "name": "Nobby 170B",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "#",
+  "extra": [
+   "--mac 0xa8"
+  ],
+  "note": "אין סיבוב ואין כפתור אמצע",
+  "spd_pre": []
+ },
+ {
+  "num": 8,
+  "name": "Smart Watch DZ09",
+  "chip": "SC6531",
+  "lcd": "240x240 GC9307",
+  "boot_key": "none",
+  "extra": [
+   "--spi 0",
+   "--lcd 0x80009307"
+  ],
+  "note": "שעון חכם: אין שליטה, רק הקלטות",
+  "spd_pre": []
+ },
+ {
+  "num": 9,
+  "name": "Nokia 105 (TA-1174)",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735",
+  "boot_key": "7",
+  "extra": [],
+  "note": "",
+  "spd_pre": [
+   "end_data 0"
+  ]
+ },
+ {
+  "num": 10,
+  "name": "BQ 3586 Tank Max",
+  "chip": "SC6531E",
+  "lcd": "320x480 R61529",
+  "boot_key": "#",
+  "extra": [
+   "--bl_gpio 19"
+  ],
+  "note": "תאורה אחורית דורשת gpio",
+  "spd_pre": []
+ },
+ {
+  "num": 11,
+  "name": "Samsung B310E",
+  "chip": "SC6530C",
+  "lcd": "128x160 ST7735",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 12,
+  "name": "Fontel FP200",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 13,
+  "name": "Vertex D514",
+  "chip": "SC6531E",
+  "lcd": "240x320 ???",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 14,
+  "name": "Fly TS114",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9306",
+  "boot_key": "right soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 15,
+  "name": "Energizer E12",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "1",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 16,
+  "name": "Itel it5626",
+  "chip": "SC6531",
+  "lcd": "240x320 GC9307",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 17,
+  "name": "Sunwind C2401",
+  "chip": "SC6531E",
+  "lcd": "240x320 ST7789",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 18,
+  "name": "DEXP SD2810",
+  "chip": "SC6531E",
+  "lcd": "240x320 NV3029G",
+  "boot_key": "2",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 19,
+  "name": "Nokia 6310 (TA-1400)",
+  "chip": "SC6531E",
+  "lcd": "240x320 ???",
+  "boot_key": "right soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": [
+   "end_data 0"
+  ]
+ },
+ {
+  "num": 20,
+  "name": "YX Q5 Kids Camera",
+  "chip": "SC6531",
+  "lcd": "128x160 NV3023",
+  "boot_key": "shutter",
+  "extra": [
+   "--mac 0xa8"
+  ],
+  "note": "מצלמת ילדים: אין סיבוב",
+  "spd_pre": []
+ },
+ {
+  "num": 21,
+  "name": "Nomi i184",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9102",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 22,
+  "name": "Sigma IO67",
+  "chip": "SC6531",
+  "lcd": "240x320 GC9305",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 23,
+  "name": "Samsung GT-E1272",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735P",
+  "boot_key": "2",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 24,
+  "name": "Samsung GT-E1272",
+  "chip": "SC6530",
+  "lcd": "128x160 ST7735",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 25,
+  "name": "F+ F197",
+  "chip": "SC6531E",
+  "lcd": "128x160 NV3023",
+  "boot_key": "1",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 26,
+  "name": "Alcatel 2003D",
+  "chip": "SC6531E",
+  "lcd": "240x320 ST7789",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 27,
+  "name": "Alcatel 2019G",
+  "chip": "SC6531E",
+  "lcd": "320x240 GC9308",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "מקש חיוג משמש כמקש שמאלי",
+  "spd_pre": []
+ },
+ {
+  "num": 28,
+  "name": "Texet TM-122",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "0",
+  "extra": [
+   "--lcd 0x80009106"
+  ],
+  "note": "מתקן רעידות במסך",
+  "spd_pre": []
+ },
+ {
+  "num": 29,
+  "name": "Texet TM-130",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "0",
+  "extra": [
+   "--lcd 0x80009106"
+  ],
+  "note": "מתקן רעידות במסך",
+  "spd_pre": []
+ },
+ {
+  "num": 30,
+  "name": "Olmio E29",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9300",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 31,
+  "name": "Texet TM-B307",
+  "chip": "SC6531E",
+  "lcd": "240x320 ST7789",
+  "boot_key": "2",
+  "extra": [
+   "--gpio_init"
+  ],
+  "note": "מונע הדלקת פנס",
+  "spd_pre": []
+ },
+ {
+  "num": 32,
+  "name": "Olmio E35",
+  "chip": "SC6531E",
+  "lcd": "320x480 ILI9481",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 33,
+  "name": "Texet TM-D324",
+  "chip": "SC6531E",
+  "lcd": "320x480 NT35310",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 34,
+  "name": "Texet TM-302",
+  "chip": "SC6531",
+  "lcd": "240x320 ST7789",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 35,
+  "name": "Strike A13",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 36,
+  "name": "Olmio A25",
+  "chip": "SC6531E",
+  "lcd": "240x320 ILI9328",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 37,
+  "name": "Tokky FP50",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9106",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 38,
+  "name": "Texet TM-D328",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9306",
+  "boot_key": "right",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 39,
+  "name": "Texet TM-321",
+  "chip": "SC6531E",
+  "lcd": "240x400 SPFD5420A",
+  "boot_key": "1",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 40,
+  "name": "Texet TM-308",
+  "chip": "SC6531E",
+  "lcd": "240x320 S6D04H0A",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 41,
+  "name": "Texet TM-B316",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735P",
+  "boot_key": "9",
+  "extra": [
+   "--lcd 0x8083760f",
+   "--rotate 1,0"
+  ],
+  "note": "מסך ומקשים בסיבוב שונה",
+  "spd_pre": []
+ },
+ {
+  "num": 42,
+  "name": "Texet TM-B323",
+  "chip": "SC6531E",
+  "lcd": "176x220 ILI9225G",
+  "boot_key": "9",
+  "extra": [
+   "--rotate 3,0",
+   "--keyflags 1"
+  ],
+  "note": "רזולוציה נדירה",
+  "spd_pre": []
+ },
+ {
+  "num": 43,
+  "name": "Texet TM-B213",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9300",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 44,
+  "name": "Olmio A15",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735S",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 45,
+  "name": "Texet TM-B208",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "left soft",
+  "extra": [
+   "--rotate 3,0",
+   "--keyflags 1"
+  ],
+  "note": "סיבוב מקשים",
+  "spd_pre": []
+ },
+ {
+  "num": 46,
+  "name": "Olmio X04",
+  "chip": "SC6531",
+  "lcd": "240x320 ILI9341",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 47,
+  "name": "Tokky FP10",
+  "chip": "SC6531",
+  "lcd": "128x64  ST7567A",
+  "boot_key": "up",
+  "extra": [
+   "--lcd 0x7567"
+  ],
+  "note": "מסך מונוכרום",
+  "spd_pre": []
+ },
+ {
+  "num": 48,
+  "name": "Fontel FP100",
+  "chip": "SC6531",
+  "lcd": "128x64  ST7567A",
+  "boot_key": "all d-pad",
+  "extra": [
+   "--lcd 0x7567"
+  ],
+  "note": "מסך מונוכרום",
+  "spd_pre": []
+ },
+ {
+  "num": 49,
+  "name": "Joy's S16",
+  "chip": "SC6530C",
+  "lcd": "96x68  HX1230",
+  "boot_key": "up",
+  "extra": [
+   "--lcd 0x1230"
+  ],
+  "note": "מסך מונוכרום קטן",
+  "spd_pre": []
+ },
+ {
+  "num": 50,
+  "name": "Joy's S19",
+  "chip": "SC6531",
+  "lcd": "128x64  ST7565R",
+  "boot_key": "3",
+  "extra": [
+   "--lcd 0x7565"
+  ],
+  "note": "מסך מונוכרום",
+  "spd_pre": []
+ },
+ {
+  "num": 51,
+  "name": "Vertex M114",
+  "chip": "SC6530C",
+  "lcd": "96x68  HX1230",
+  "boot_key": "up",
+  "extra": [
+   "--lcd 0x1230"
+  ],
+  "note": "מסך מונוכרום קטן",
+  "spd_pre": []
+ },
+ {
+  "num": 52,
+  "name": "LONG-CZ J9",
+  "chip": "SC6531E",
+  "lcd": "64x48  SSD1306",
+  "boot_key": "right soft",
+  "extra": [
+   "--lcd 0x1306"
+  ],
+  "note": "מסך מונוכרום",
+  "spd_pre": []
+ },
+ {
+  "num": 53,
+  "name": "Digma Linx A106",
+  "chip": "SC6530C",
+  "lcd": "96x68  HX1230",
+  "boot_key": "up",
+  "extra": [
+   "--lcd 0x1230"
+  ],
+  "note": "מסך מונוכרום קטן",
+  "spd_pre": []
+ },
+ {
+  "num": 54,
+  "name": "Prestigio Wize J1",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "9",
+  "extra": [
+   "--lcd 0x80009106"
+  ],
+  "note": "מקשי 0 ו-# שונים",
+  "spd_pre": []
+ },
+ {
+  "num": 55,
+  "name": "Texet TM-B322",
+  "chip": "SC6531",
+  "lcd": "128x64  ST7567A",
+  "boot_key": "0",
+  "extra": [
+   "--lcd 0x7567"
+  ],
+  "note": "מקש חיוג משמש כמקש שמאלי",
+  "spd_pre": []
+ },
+ {
+  "num": 56,
+  "name": "Itel it5615",
+  "chip": "SC6531",
+  "lcd": "240x320 ST7789",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 57,
+  "name": "Jinga Simple F200n",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9102",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 58,
+  "name": "Jinga Simple F170",
+  "chip": "SC6531",
+  "lcd": "128x160 GC9102",
+  "boot_key": "right soft",
+  "extra": [
+   "--mac 0xd8"
+  ],
+  "note": "כיול מקשים",
+  "spd_pre": []
+ },
+ {
+  "num": 59,
+  "name": "Nokia 105 (TA-1203)",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735",
+  "boot_key": "7",
+  "extra": [],
+  "note": "",
+  "spd_pre": [
+   "end_data 0"
+  ]
+ },
+ {
+  "num": 60,
+  "name": "Nokia 110 (TA-1192)",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735",
+  "boot_key": "right soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": [
+   "end_data 0"
+  ]
+ },
+ {
+  "num": 61,
+  "name": "Bjorn P220",
+  "chip": "SC6531",
+  "lcd": "128x160 NV3021",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 62,
+  "name": "Cavion Base 1.7",
+  "chip": "SC6531",
+  "lcd": "128x160 NV3021",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 63,
+  "name": "Nokia 105 (TA-1575)",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": [
+   "end_data 0"
+  ]
+ },
+ {
+  "num": 64,
+  "name": "Texet TM-408",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9307",
+  "boot_key": "#",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 65,
+  "name": "CHAKEYAKE T190",
+  "chip": "UMS9117",
+  "lcd": "128x160 GC9106",
+  "boot_key": "*",
+  "extra": [
+   "--rotate 3,0",
+   "--keyflags 1"
+  ],
+  "note": "סיבוב מקשים",
+  "spd_pre": []
+ },
+ {
+  "num": 66,
+  "name": "Inoi 140 4G",
+  "chip": "UMS9117",
+  "lcd": "128x160 ST7735S",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 67,
+  "name": "BQ 1800L One",
+  "chip": "UMS9117",
+  "lcd": "128x160 GC9106",
+  "boot_key": "4",
+  "extra": [
+   "--lcd 0x80009106"
+  ],
+  "note": "מתקן רעידות במסך",
+  "spd_pre": []
+ },
+ {
+  "num": 68,
+  "name": "IPRO K6",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9306",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 69,
+  "name": "Inoi 284 Flip",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9306",
+  "boot_key": "2",
+  "extra": [
+   "--rotate 1,3",
+   "--gpio_data -0x28,0x6d,0x67,-0x68"
+  ],
+  "note": "מסך קדמי. למסך אחורי: --gpio_data 0x28,-0x6d,-0x67,0x68",
+  "spd_pre": []
+ },
+ {
+  "num": 70,
+  "name": "i-TOP P100",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9307",
+  "boot_key": "dial",
+  "extra": [
+   "--bl_extra rgb=0x20"
+  ],
+  "note": "תאורה אחורית",
+  "spd_pre": []
+ },
+ {
+  "num": 71,
+  "name": "Nokia 110 4G (TA-1543)",
+  "chip": "UMS9117",
+  "lcd": "128x160 ST7735P3",
+  "boot_key": "*",
+  "extra": [
+   "--bl_extra rgb=0xe"
+  ],
+  "note": "תאורה אחורית",
+  "spd_pre": [
+   "t117_exec_dist 0x314d"
+  ]
+ },
+ {
+  "num": 72,
+  "name": "Nokia 106 4G (TA-1553)",
+  "chip": "UMS9117",
+  "lcd": "128x160 ST7735P3",
+  "boot_key": "*",
+  "extra": [
+   "--bl_extra rgb=0xe"
+  ],
+  "note": "תאורה אחורית",
+  "spd_pre": [
+   "t117_exec_dist 0x314d"
+  ]
+ },
+ {
+  "num": 73,
+  "name": "Nokia 3210 4G (TA-1618)",
+  "chip": "UMS9117",
+  "lcd": "240x320 ST7789P3",
+  "boot_key": "*",
+  "extra": [
+   "--spi_mode 1",
+   "--bl_extra rgbw=0x14"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": [
+   "t117_exec_dist 0x314d"
+  ]
+ },
+ {
+  "num": 74,
+  "name": "Philips Xenium E6500",
+  "chip": "UMS9117",
+  "lcd": "240x320 NV3030B",
+  "boot_key": "2",
+  "extra": [
+   "--spi_mode 1",
+   "--bl_extra rw=0x34"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": []
+ },
+ {
+  "num": 75,
+  "name": "Itel it2160",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735S",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 76,
+  "name": "Alcatel 2040D",
+  "chip": "SC6531",
+  "lcd": "240x320 ILI9341",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 77,
+  "name": "Alcatel 2051X/2051D",
+  "chip": "SC6531",
+  "lcd": "240x320 GC9305",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 78,
+  "name": "HMD 2660 Flip (TA-1711)",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9307",
+  "boot_key": "*",
+  "extra": [
+   "--gpio_data -0x28,0x5f",
+   "--bl_extra rgb=0x19"
+  ],
+  "note": "מסך קדמי. למסך אחורי: --gpio_data 0x28,-0x5f --bl_extra w=0x2d",
+  "spd_pre": []
+ },
+ {
+  "num": 79,
+  "name": "IPRO A1 Mini",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "2",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 80,
+  "name": "Samsung GT-E1200R",
+  "chip": "SC6530C",
+  "lcd": "128x128 ST7735",
+  "boot_key": "center",
+  "extra": [
+   "--keymap keymap_gt_e1200r.bin"
+  ],
+  "note": "דורש קובץ keymap מהגרסאות",
+  "spd_pre": []
+ },
+ {
+  "num": 81,
+  "name": "Nokia 215 4G (TA-1278)",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9305",
+  "boot_key": "left soft",
+  "extra": [
+   "--spi_mode 1",
+   "--bl_extra rgbw=0x16"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": [
+   "t117_exec_dist 0x314d"
+  ]
+ },
+ {
+  "num": 82,
+  "name": "HMD 130 Music",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9307",
+  "boot_key": "*",
+  "extra": [
+   "--spi_mode 1",
+   "--gpio_data -0x1c"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": []
+ },
+ {
+  "num": 83,
+  "name": "Texet TM-D109",
+  "chip": "SC6531",
+  "lcd": "128x160 ST7735",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 84,
+  "name": "Jinga Simple F150",
+  "chip": "SC6531",
+  "lcd": "128x160 ST7735",
+  "boot_key": "9",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 85,
+  "name": "Fly FF177",
+  "chip": "SC6531",
+  "lcd": "128x160 ST7735",
+  "boot_key": "0",
+  "extra": [
+   "--spi 0",
+   "--lcd 0x80007c89"
+  ],
+  "note": "מזהה מסך מיוחד",
+  "spd_pre": []
+ },
+ {
+  "num": 86,
+  "name": "Explay Simple",
+  "chip": "SC6531",
+  "lcd": "240x320 ILI9341",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 87,
+  "name": "BQM 2201 Rio",
+  "chip": "SC6531",
+  "lcd": "176x220 ILI9225G",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 88,
+  "name": "Itel it2161R",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9104",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 89,
+  "name": "BQM 2400 Taipei",
+  "chip": "SC6531",
+  "lcd": "240x320 NV3029E",
+  "boot_key": "center",
+  "extra": [
+   "--lcd 0x80313032"
+  ],
+  "note": "סיבוב 90 מעלות שבור",
+  "spd_pre": []
+ },
+ {
+  "num": 90,
+  "name": "HMD 150 Music",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9307",
+  "boot_key": "*",
+  "extra": [
+   "--spi_mode 1",
+   "--gpio_data -0x1c"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": []
+ },
+ {
+  "num": 91,
+  "name": "Itel it2163A",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 92,
+  "name": "Lexand LPH1 Mini",
+  "chip": "SC6531",
+  "lcd": "128x128 GC9101",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 93,
+  "name": "BQM 1406 Vitre",
+  "chip": "SC6531",
+  "lcd": "128x128 ST7735S",
+  "boot_key": "left soft",
+  "extra": [
+   "--lcd 0x807c89f0"
+  ],
+  "note": "מזהה מסך מיוחד",
+  "spd_pre": []
+ },
+ {
+  "num": 94,
+  "name": "BQ 2405 Dream",
+  "chip": "SC6531",
+  "lcd": "240x320 ST7789",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 95,
+  "name": "Texet TM-404",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9300",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 96,
+  "name": "Texet TM-422",
+  "chip": "SC6531",
+  "lcd": "240x320 ST7789",
+  "boot_key": "0",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 97,
+  "name": "DEXP A281",
+  "chip": "SC6531E",
+  "lcd": "240x320 GC9300",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 98,
+  "name": "Fly FF180",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "#",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 99,
+  "name": "Fontel SP230",
+  "chip": "SC6531E",
+  "lcd": "320x240 ILI9342",
+  "boot_key": "9",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 100,
+  "name": "BQ 3590 Step XXL+",
+  "chip": "SC6531E",
+  "lcd": "240x320 ILI9340X",
+  "boot_key": "dial",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 101,
+  "name": "Alcatel 2053D",
+  "chip": "SC6531E",
+  "lcd": "240x320 ???",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 101,
+  "name": "Philips Xenium E2101",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735P3",
+  "boot_key": "left soft",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 102,
+  "name": "meanIT F3 MAX",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "2",
+  "extra": [
+   "--rotate 3,0"
+  ],
+  "note": "סיבוב מקשים",
+  "spd_pre": []
+ },
+ {
+  "num": 103,
+  "name": "Inoi 240 Modern 4G",
+  "chip": "UMS9117",
+  "lcd": "128x160 NV3023",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 104,
+  "name": "Inoi 244 Modern 4G",
+  "chip": "UMS9117",
+  "lcd": "240x320 NV3030",
+  "boot_key": "*",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 105,
+  "name": "meanIT Veteran",
+  "chip": "SC6531E",
+  "lcd": "128x160 GC9106",
+  "boot_key": "2",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ },
+ {
+  "num": 106,
+  "name": "MKTEL M2023",
+  "chip": "SC6531E",
+  "lcd": "128x160 ST7735",
+  "boot_key": "left soft",
+  "extra": [
+   "--lcd 0x80006635"
+  ],
+  "note": "אם הצבעים הפוכים",
+  "spd_pre": []
+ },
+ {
+  "num": 107,
+  "name": "MaxCom MM445",
+  "chip": "UMS9117",
+  "lcd": "240x320 GC9307",
+  "boot_key": "#",
+  "extra": [
+   "--spi_mode 1"
+  ],
+  "note": "מסך SPI",
+  "spd_pre": []
+ },
+ {
+  "num": 108,
+  "name": "Micromax X705",
+  "chip": "SC6531",
+  "lcd": "240x320 GC9304",
+  "boot_key": "center",
+  "extra": [],
+  "note": "",
+  "spd_pre": []
+ }
+]
